@@ -56,8 +56,6 @@ Thumbs.db
 /.nx/cache
 .nx/workspace-data
 
-/apps/web-app/src/environments/environment.local.ts
-
 # Ignore Firebase logs
 /*.log
 
