@@ -1,3 +1,17 @@
+## [3.22.15](https://github.com/GavinLilly/SchemeTwister/compare/v3.22.14...v3.22.15) (2026-12-31)
+
+### Dependencies
+
+* **deps:** bump @hono/node-server from 2.1.5 to 2.1.8 ([cc28cfb](https://github.com/GavinLilly/SchemeTwister/commit/cc28cfbc01724ef50fc8e460e4f7c9bc917605a4))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([b8d5075](https://github.com/GavinLilly/SchemeTwister/commit/b8d5075d537fad1dbe3fea1282c0c964665c9221))
+* **deps:** bump es-toolkit from 1.53.0 to 1.54.0 ([4c88f67](https://github.com/GavinLilly/SchemeTwister/commit/4c88f6792474f77b47c2b1969b6cefd9ca183f15))
+* **deps:** bump glob from 10.5.0 to 15.0.0 ([a3bf235](https://github.com/GavinLilly/SchemeTwister/commit/a3bf235881d9cdc634ea3bf7979d628af9d45191))
+* **deps:** bump hono from 4.13.14 to 4.13.18 ([43cf64a](https://github.com/GavinLilly/SchemeTwister/commit/43cf64ae23ab8dc62a54fbb126ec7ed462860482))
+* **deps:** bump hono from 4.13.18 to 4.13.28 ([eeb4e35](https://github.com/GavinLilly/SchemeTwister/commit/eeb4e35035b509508e66be07a0c817120daf0121))
+* **deps:** bump http-proxy-middleware from 2.0.10 to 2.0.12 ([b0ab839](https://github.com/GavinLilly/SchemeTwister/commit/b0ab839dff4130e7be6d167811acc65ada6b7b6f))
+* **deps:** bump postcss-selector-parser from 7.1.7 to 7.2.1 ([c72c01d](https://github.com/GavinLilly/SchemeTwister/commit/c72c01d6ad1b73378cb4c8b7b5940a011c59f16f))
+* **deps:** bump probe-image-size from 7.4.0 to 7.5.0 ([4475ecd](https://github.com/GavinLilly/SchemeTwister/commit/4475ecdff799b4f294a31e9f0d169517934d1306))
+
 ## [3.22.14](https://github.com/GavinLilly/SchemeTwister/compare/v3.22.13...v3.22.14) (2026-10-29)
 
 ### Dependencies
