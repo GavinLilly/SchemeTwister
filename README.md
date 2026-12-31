@@ -50,13 +50,19 @@ pnpm install
 - Run schemetwister web app
 
 ```shell
-nx serve web-app
+pnpm start
+```
+
+- To use the local Firebase/environment configuration, run:
+
+```shell
+pnpm startdev
 ```
 
 - Commit your changes
 
 ```shell
-pnpm run cm
+pnpm run commit
 ```
 
 ---
