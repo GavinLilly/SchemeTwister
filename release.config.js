@@ -64,7 +64,8 @@ export default {
     [
       '@semantic-release/exec',
       {
-        prepareCmd: 'pnpm pack --out dist.tgz',
+        prepareCmd:
+          'pnpm version ${nextRelease.version} --git-tag-version=false && pnpm pack --out dist.tgz',
       },
     ],
     [
