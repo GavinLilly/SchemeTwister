@@ -175,13 +175,17 @@ describe('Require Hero Name', () => {
         )
       ).toHaveLength(0);
     });
-    it('should throw an error when no cards are available with "Bar" in their name', () => {
+    it('should throw when no hero name is available', () => {
       const store = new StoreBuilder()
         .withAllFromGamesets(gameSetFactory.createGameSet())
         .build();
+      const longestHeroNameLength = Math.max(
+        ...store.heroStore.availableCards.map((hero) => hero.name.length)
+      );
+      const unavailableHeroName = 'x'.repeat(longestHeroNameLength + 1);
       const scheme = new RequireCardInDeckScheme(
         mockCardFactory.createSchemeDefinition(),
-        new RequireCardName('Bar', 1, true),
+        new RequireCardName(unavailableHeroName, 1, true),
         new RequireHero(),
         DECK_TYPE.hero
       );
