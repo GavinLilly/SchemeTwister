@@ -13,9 +13,7 @@
   "targets": {
     "build": {
       "executor": "@angular-devkit/build-angular:browser-esbuild",
-      "outputs": [
-        "{options.outputPath}"
-      ],
+      "outputs": ["{options.outputPath}"],
       "options": {
         "outputPath": "dist/apps/web-app",
         "index": "apps/web-app/src/index.html",
@@ -53,9 +51,7 @@
             "output": "./assets/icons/teams"
           }
         ],
-        "styles": [
-          "apps/web-app/src/styles.scss"
-        ],
+        "styles": ["apps/web-app/src/styles.scss"],
         "scripts": [],
         "sourceMap": true,
         "buildOptimizer": false,
@@ -115,6 +111,9 @@
         "local": {
           "buildTarget": "web-app:build:local"
         }
+      },
+      "readyWhen": {
+        "signal": true
       }
     },
     "extract-i18n": {
@@ -131,9 +130,7 @@
         "{workspaceRoot}/eslint.config.mjs",
         "{workspaceRoot}/tools/eslint-rules/**/*",
         {
-          "externalDependencies": [
-            "eslint"
-          ]
+          "externalDependencies": ["eslint"]
         }
       ]
     },
